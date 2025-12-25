@@ -1,0 +1,108 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  
+}
+/* Navigation */
+nav {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 1.5rem;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.btn {
+  background: #111;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Sections */
+section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 2rem;
+}
+
+/* Skills */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.skills-container span {
+  background: #eee;
+  padding: 0.7rem 1.2rem;
+  border-radius: 20px;
+}
+
+/* Projects */
+.project-card {
+  background: #f9f9f9;
+  padding: 2rem;
+  margin: 1.5rem auto;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.project-card a {
+  margin: 0 0.5rem;
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  padding: 1.5rem;
+}
